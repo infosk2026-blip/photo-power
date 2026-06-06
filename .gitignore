@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# AI model weights (large files - downloaded automatically at runtime)
+api/weights/
+*.pth
+*.onnx
+*.safetensors
+
+# rembg model cache
+.u2net/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+.trae/
+
+# Temp files
+tmp_test_images/
+*.tmp
+
+# Node
+node_modules/
